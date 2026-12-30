@@ -1,0 +1,5 @@
+#!/bin/bash
+echo "HibernateDelaySec=1min" >> /etc/systemd/sleep.conf && systemctl suspend-then-hibernate
+#/etc/systemd/system/clear-hibernate-delay.service
+#/usr/local/bin/clear-hibernate-delay.sh
+                                               
